@@ -10,5 +10,6 @@ Python learning notebooks organized by day. Each day folder contains a notebook 
 - [Day-04](Day-04/README.md) — Sets, tuples, and problem solving
 - [Day-05](Day-05/README.md) — Python lists
 - [Day-06](Day-06/README.md) — Python functions
+- [Day-07](Day-07/README.md) — Advanced functions and recursion
 
 This learning journey continues with ChatGPT, which provides the practice questions and reviews the solutions.
