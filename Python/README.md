@@ -15,5 +15,6 @@ Python learning notebooks organized by day. Each day folder contains a notebook 
 - [Day-09](Day-09/README.md) - Iterators and generators
 - [Day-10](Day-10/README.md) - Python decorators
 - [Day-11](Day-11/README.md) - Exception handling and data validation
+- [Day-12](Day-12/README.md) - File handling and data serialization
 
 This learning journey continues with ChatGPT, which provides the practice questions and reviews the solutions.
